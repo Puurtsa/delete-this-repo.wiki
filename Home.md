@@ -4,7 +4,7 @@ Tämä on harjoitustyön etusivu
 
 # XXXX-palvelun vaatimusmäärittely
 
-![](https://scontent.xx.fbcdn.net/v/t31.0-8/q83/s960x960/13433129_1399813753378887_7878252211305015948_o.jpg?oh=d5d46188f5b10d183dfc65e13b19a83c&oe=591788B4)
+![](https://scontent.xx.fbcdn.net/v/t1.0-1/c0.0.160.160/p160x160/13418757_1399813753378887_7878252211305015948_n.jpg?oh=e011a2e84d9204dfecd47160852115a2&oe=59097D57)
 
 ### Tiedot
 
