@@ -15,3 +15,4 @@ Tämä on harjoitustyön etusivu
 * Puurtsa
 * Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
+* [Linkki esimerkkivaatimusmäärittelyyn] (2vaatimusmaarittely)
