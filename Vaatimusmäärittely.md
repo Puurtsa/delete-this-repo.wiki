@@ -11,11 +11,11 @@ TTOS0100 Kurssin harjoitustyö
 * [Asiakaspolut](#asiakaspolut)
 * [Yleiset käyttötapaukset](#yleiset_k%C3%A4ytt%C3%B6tapaukset)
 * [Touchpoint-kuva](#touchpoint-kuva)
-* [Yleiset toiminnalliset vaatimukset](#yleiset_toiminnalliset vaatimukset)
-* [Yleiset ei-toiminnalliset vaatimukset](#yleiset ei-toiminnalliset vaatimukset)
-* [Tärkeimmät ominaisuudet](#tärkeimmät ominaisuudet)
+* [Yleiset toiminnalliset vaatimukset](#yleiset-toiminnalliset-vaatimukset)
+* [Yleiset ei-toiminnalliset vaatimukset](#yleiset-ei-toiminnalliset-vaatimukset)
+* [Tärkeimmät ominaisuudet](#t%C3%A4rkeimm%C3%A4t-ominaisuudet)
 * [Testitapaukset](#testitapaukset)
-* [MockUp-prototyyppi](#mockUp-prototyyppi)
+* [MockUp-prototyyppi](#mockup-prototyyppi)
 
 ![](https://scontent.xx.fbcdn.net/v/t1.0-1/c0.0.160.160/p160x160/13418757_1399813753378887_7878252211305015948_n.jpg?oh=e011a2e84d9204dfecd47160852115a2&oe=59097D57)
 
