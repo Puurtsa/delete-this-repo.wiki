@@ -1,7 +1,7 @@
 # Yleiset käyttötapaukset
 
-*[Salasanan vaihto](salasanan-vaihto)
-*[Opinnäytetyön arviointi]()
+* [Salasanan vaihto](salasanan-vaihto)
+* [Opinnäytetyön arviointi]()
 
 
 ## User case 1. Salasanan vaihto
