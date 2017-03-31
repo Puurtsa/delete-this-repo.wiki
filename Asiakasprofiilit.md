@@ -8,3 +8,37 @@
 
 Ryhmä/Segmentti: Opiskelija (Opinnäytetyöntekijä)
 Välineet ja vehkeet: Jonkin verran elektroniikkaa, ymmärtää tietotekniikasta ihan perustasolla hyvin
+
+#Profiili2
+
+![http://image.prntscr.com/image/e71c8e86fe1e46189062d9556ef2ceb8.png](http://image.prntscr.com/image/e71c8e86fe1e46189062d9556ef2ceb8.png)
+
+*Jussi vehnäniitty
+*24v-Logistiikka-alan insinööriopiskelija
+*Maalaisena tietää mitä se on kun pitää pitkiä matkoja ravata tai odottaa paperien saapumista perillä. Kuuli palvelusta, joten päätti haluta vertaisarvioida kaverinsa työn kokemuksen ja tutustumisen vuoksi.
+
+Segmentti/Ryhmä: Opiskelija (vertaisarvijoija)
+
+Välineet/Vehkeet: Ei juurikaan löydy, pöytäkone winukka xp:llä ja vanhempi puhelin. ei kuitenkaan pelkää uutta.
+
+#Profiili3 
+
+![http://image.prntscr.com/image/6d0712c3e01c4927a0e05a1427fd9b81.png](http://image.prntscr.com/image/6d0712c3e01c4927a0e05a1427fd9b81.png)
+
+*Karoliina Kivikankku
+*Opettaja/Lehtori Jamkilla
+*Haluaa potkia laiskoja oppilaita persuksille ja vauhdittaa vähänkin viivästyviä hommia. Kova laittamaan asioihin vauhtia. Hän ei arastele palautteessa ja hänen tarmokkuutensa jopa toimii.
+
+Segmentti/Ryhmä: Koulutusvastaava
+
+Välineet/Vehkeet: Löytyy, vaikka välillä polttaa päreensä niihin.
+
+#Profiili4
+
+![http://image.prntscr.com/image/5f174b9ebfec49e28e604dd6b637eccb.png](http://image.prntscr.com/image/5f174b9ebfec49e28e604dd6b637eccb.png)
+
+*Jorma Scheilingsteiger
+*Opettaja/Professori
+*Varsinainen Intellektuelli. Saattaa viettää päiväkausia projektin ääressä tai löytää itsensä area 51:n ufon tutkimuskeskuksesta havaji-paidassa. Koskaan ei tiedä mitä Scheilingsteigerin päässä raksuttaa. Hallitsee hommansa vaikka käyttääkin omia konstejaan, uskoo saavansa oppilaat valmistumaan.
+
+Välineet ja vehkeet: Ollut siitä asti kun ensimmäinen koira lähetettiin maatakiertävälle radalle.
