@@ -52,7 +52,7 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 #### Tiedot
 
-![https://drive.google.com/open?id=0BynV2BMHx9vKV2xaRlp1Q0dRTTA](https://drive.google.com/open?id=0BynV2BMHx9vKV2xaRlp1Q0dRTTA)
+![https://lh5.googleusercontent.com/L2wrhyUMiMv56NYKwAT1wWiocI7WVBw55mrUPBDYp-q_wZcT2zLr7SEPpFtGFi6uHNeb71Vc6REq1qk=w1920-h901](https://lh5.googleusercontent.com/L2wrhyUMiMv56NYKwAT1wWiocI7WVBw55mrUPBDYp-q_wZcT2zLr7SEPpFtGFi6uHNeb71Vc6REq1qk=w1920-h901)
 
 * Puurtsa
 * Versionumero 0.1
