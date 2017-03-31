@@ -54,10 +54,9 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ![https://lh4.googleusercontent.com/C-NoE4FsYh3YrzEdMxB8RAJ0IAEiubGuCCty9tfDUW78jWu-UZknxS7hznmtO5MZVqMFdCl5ZLaE2HM=w1920-h950-rw](https://lh4.googleusercontent.com/C-NoE4FsYh3YrzEdMxB8RAJ0IAEiubGuCCty9tfDUW78jWu-UZknxS7hznmtO5MZVqMFdCl5ZLaE2HM=w1920-h950-rw)
 
-## Yleiset käyttötapaukset
+## Yleiset käyttötapaukset (User cases)
 
-* [User case 1]()
-* [User case 2]()
+* [Salasanan vaihto & Työn arviointi](https://github.com/Puurtsa/delete-this-repo/wiki/User-Cases)
 
 ## Yleiset toiminnalliset vaatimukset
 
