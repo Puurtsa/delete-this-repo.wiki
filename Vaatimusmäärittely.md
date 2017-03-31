@@ -32,6 +32,8 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ### Asiakasprofiilit
 
+|Profiili|Toimenkuva|Nimi|Rooli|
+|:---------|----------|:----------------:|
 |Profiili 1|Opiskelija|Pate|ONT:n tekijä|
 |Profiili 2||Opiskelija|Jussi|Vertaisarvijoija|
 |Profiili 3|Opettaja|Jorma|Ohjaaja|
