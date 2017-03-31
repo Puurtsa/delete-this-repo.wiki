@@ -56,8 +56,8 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ## Yleiset käyttötapaukset
 
-[User case 1]()
-[User case 2]()
+*[User case 1]()
+*[User case 2]()
 
 ## Yleiset toiminnalliset vaatimukset
 
