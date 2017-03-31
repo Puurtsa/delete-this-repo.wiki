@@ -1,7 +1,7 @@
 # Yleiset käyttötapaukset
 
-* ### [Salasanan vaihto](#user-case-1-uuden-salasanan-luominen-vanhan-unohtuessa)
-* ### [Opinnäytetyön arviointi](#user-case-2-opinn%C3%A4ytety%C3%B6n-arviointi)
+* #### [Salasanan vaihto](#user-case-1-uuden-salasanan-luominen-vanhan-unohtuessa)
+* #### [Opinnäytetyön arviointi](#user-case-2-opinn%C3%A4ytety%C3%B6n-arviointi)
 
 
 ## User case 1. Uuden salasanan luominen vanhan unohtuessa
