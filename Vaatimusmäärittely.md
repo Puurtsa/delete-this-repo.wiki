@@ -8,7 +8,7 @@ TTOS0100 Kurssin harjoitustyö
 * [Palvelukuvaus](#palvelukuvaus)
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhm%C3%A4t-ja-profiilikuvaukset)
-* [Asiakaspolut](#asiakaspolut)
+* [Asiakaspolut](#asiakaspolku)
 * [Yleiset käyttötapaukset](#yleiset_k%C3%A4ytt%C3%B6tapaukset)
 * [Touchpoint-kuva](#touchpoint-kuva)
 * [Yleiset toiminnalliset vaatimukset](#yleiset-toiminnalliset-vaatimukset)
