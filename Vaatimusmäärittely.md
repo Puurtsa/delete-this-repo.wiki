@@ -5,17 +5,17 @@ TTOS0100 Kurssin harjoitustyö
 ## Sisällysluettelo
 
 * [Johdatus](vaatimusmaarittely)
-* [Linkki vaatimusmäärittelyyn] (Palvelukuvaus)
-* [Linkki vaatimusmäärittelyyn] (Asiakastarina)
-* [Linkki vaatimusmäärittelyyn] (Sidosryhmät ja profiilikuvaukset)
-* [Linkki vaatimusmäärittelyyn] (Asiakaspolut)
-* [Linkki vaatimusmäärittelyyn] (Yleiset käyttötapaukset)
-* [Linkki vaatimusmäärittelyyn] (Touchpoint-kuva)
-* [Linkki vaatimusmäärittelyyn] (Yleiset toiminnalliset vaatimukset)
-* [Linkki vaatimusmäärittelyyn] (Yleiset ei-toiminnalliset vaatimukset)
-* [Linkki vaatimusmäärittelyyn] (Tärkeimmät ominaisuudet)
-* [Linkki vaatimusmäärittelyyn] (Testitapaukset)
-* [Linkki vaatimusmäärittelyyn] (MockUp-prototyyppi)
+* [Palvelukuvaus](vaatimusmaarittely)
+* [Asiakastarina](vaatimusmaarittely)
+* [Sidosryhmät ja profiilikuvaukset](vaatimusmaarittely)
+* [Asiakaspolut(vaatimusmaarittely)
+* [Yleiset käyttötapaukset](vaatimusmaarittely)
+* [Touchpoint-kuva](vaatimusmaarittely)
+* [Yleiset toiminnalliset vaatimukset](vaatimusmaarittely)
+* [Yleiset ei-toiminnalliset vaatimukset](vaatimusmaarittely)
+* [Tärkeimmät ominaisuudet](vaatimusmaarittely)
+* [Testitapaukset](vaatimusmaarittely)
+* [MockUp-prototyyppi](vaatimusmaarittely)
 
 ![](https://scontent.xx.fbcdn.net/v/t1.0-1/c0.0.160.160/p160x160/13418757_1399813753378887_7878252211305015948_n.jpg?oh=e011a2e84d9204dfecd47160852115a2&oe=59097D57)
 
