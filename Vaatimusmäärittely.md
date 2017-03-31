@@ -11,8 +11,8 @@ TTOS0100 Kurssin harjoitustyö
 * [Asiakaspolku](#asiakaspolku)
 * [Touchpoint-kuva](#touchpoint-kuva)
 * [Yleiset käyttötapaukset](#yleiset-k%C3%A4ytt%C3%B6tapaukset)
-* [Yleiset toiminnalliset vaatimukset](#yleiset-toiminnalliset-vaatimukset)
-* [Yleiset ei-toiminnalliset vaatimukset](#yleiset-ei-toiminnalliset-vaatimukset)
+* [Yleiset toiminnalliset vaatimukset](#palvelun-yleiset-toiminnaliset-vaatimukset)
+* [Yleiset ei-toiminnalliset vaatimukset](#palvelun-yleiset-ei-toiminnalliset-vaatimukset)
 * [Ominaisuudet](#yleiset-ominaisuudet-ja-testitapaukset)
 * [Tärkeimmät ominaisuudet](#t%C3%A4rkeimm%C3%A4t-ominaisuudet)
 * [Testitapaukset](#testitapaukset)
@@ -31,10 +31,6 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 ## Sidosryhmät ja profiilikuvaukset
 
 ### Asiakasprofiilit
-|Koirarotu|KPL|
-| ----- | ----- |
-|Suomenpystykorva |30 |
-|Saksanpaimenkoira|50 |
 
 |Profiili|Toimenkuva|Nimi|Rooli|
 | ---- | ---- | ---- | ---- |
@@ -69,23 +65,23 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 |Id|Vaatimuksen kuvaus|
 | --- | --- |
-|Vaa001|Palveluun voi kirjautua vain JAMKIlta saaduilla tunnuksilla                                                  |
-|Vaa002|Arviointia täytyy pystyä kommentoimaan.                                                                      |
-|Vaa003|Työn arvioinnin voi jättää kesken tallentamalla sen, ja jatkamalla myöhemmin siitä mihin jäi.                |
-|Vaa004|palvelun yläreunassa on help painikkeet, kielipainikkeet (english, sweden?) ja asetukset.                    |
-|Vaa005|Palvelun täytyy voida tukea yleisiä tiedostomuotoja.                                                         |
-|Vaa006|Palvelussa mobiilituki (android, IOS).                                                                       |
-|Vaa007|Unohtunut salasana pystytään vaihtamaan, samoin nimi/muut tiedot.                                            |
-|Vaa008|Palveluun pääsee muutakin kautta kun kirjoittamalla nimi googleen (elmosta, intrasta, Optimasta, Asiosta jne.|
-|Vaa009|palvelu 24/7 (lukuunottamatta huoltokatkoja).                                                                |
-|Vaa010|Opiskelijat eivät näe muiden opiskelijoiden töitä ilman lupaa (ei koske vertaisarvjioijia).                  |
+|Vaa001| Palveluun voi kirjautua vain JAMKIlta saaduilla tunnuksilla                                                  |
+|Vaa002| Arviointia täytyy pystyä kommentoimaan.                                                                      |
+|Vaa003| Työn arvioinnin voi jättää kesken tallentamalla sen, ja jatkamalla myöhemmin siitä mihin jäi.                |
+|Vaa004| palvelun yläreunassa on help painikkeet, kielipainikkeet (english, sweden?) ja asetukset.                    |
+|Vaa005| Palvelun täytyy voida tukea yleisiä tiedostomuotoja.                                                         |
+|Vaa006| Palvelussa mobiilituki (android, IOS).                                                                       |
+|Vaa007| Unohtunut salasana pystytään vaihtamaan, samoin nimi/muut tiedot.                                            |
+|Vaa008| Palveluun pääsee muutakin kautta kun kirjoittamalla nimi googleen (elmosta, intrasta, Optimasta, Asiosta jne.|
+|Vaa009| palvelu 24/7 (lukuunottamatta huoltokatkoja).                                                                |
+|Vaa010| Opiskelijat eivät näe muiden opiskelijoiden töitä ilman lupaa (ei koske vertaisarvjioijia).                  |
 
 
 
 
 ## Palvelun yleiset ei-toiminnalliset vaatimukset
 |Id|Vaatimuksen kuvaus|Kategoria|
-| --- | --- |
+| --- | --- | --- |
 | ETT001 |  Salattu yhteys                                                                   |Tietoturva|
 | ETT002 |  Autentikoidut käyttäjät, eli identiteetin varmistus                              |Tietoturva|
 | ETT003 |  Käyttäjätunnukset tilaajille vain Jamkin henkilöstön kautta                      |Tietoturva|
