@@ -22,4 +22,10 @@ Tällä ominaisuudella pystyy vaihtamaan kieltä. toistaiseksi epäselvää mont
 
 ![http://image.prntscr.com/image/fcca119d8504437c95361d7ded0b6a08.png](http://image.prntscr.com/image/fcca119d8504437c95361d7ded0b6a08.png)
 
-# Ominaisuus 3:
+# Ominaisuus 3: Opinnäytetyön arvionti
+
+Tällä ominaisuudella pystyt arvioimaan opinnäytetyötä vaivattomasti, nykyaikaisesti sekä sähköisesti, missä oikeastaan koko palvelussa idea onkin.
+
+
+
+![]()
