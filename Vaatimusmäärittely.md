@@ -9,8 +9,8 @@ TTOS0100 Kurssin harjoitustyö
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhm%C3%A4t-ja-profiilikuvaukset)
 * [Asiakaspolku](#asiakaspolku)
-* [Yleiset käyttötapaukset](#yleiset_k%C3%A4ytt%C3%B6tapaukset)
 * [Touchpoint-kuva](#touchpoint-kuva)
+* [Yleiset käyttötapaukset](#yleiset_k%C3%A4ytt%C3%B6tapaukset)
 * [Yleiset toiminnalliset vaatimukset](#yleiset-toiminnalliset-vaatimukset)
 * [Yleiset ei-toiminnalliset vaatimukset](#yleiset-ei-toiminnalliset-vaatimukset)
 * [Tärkeimmät ominaisuudet](#t%C3%A4rkeimm%C3%A4t-ominaisuudet)
@@ -48,15 +48,16 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ![https://lh6.googleusercontent.com/-dT5Gl1T_NjmVdoQc9kjfJIh-igxqJFK_feovzmH6Uf-6zKzB-E-EqEC64AIgfEIj66fkziPRevmA5Y=w1920-h950](https://lh6.googleusercontent.com/-dT5Gl1T_NjmVdoQc9kjfJIh-igxqJFK_feovzmH6Uf-6zKzB-E-EqEC64AIgfEIj66fkziPRevmA5Y=w1920-h950)
 
-
-
 ![]()
-
-## Yleiset käyttötapaukset
 
 ## Touchpoint-kuva
 
 ![https://lh4.googleusercontent.com/C-NoE4FsYh3YrzEdMxB8RAJ0IAEiubGuCCty9tfDUW78jWu-UZknxS7hznmtO5MZVqMFdCl5ZLaE2HM=w1920-h950-rw](https://lh4.googleusercontent.com/C-NoE4FsYh3YrzEdMxB8RAJ0IAEiubGuCCty9tfDUW78jWu-UZknxS7hznmtO5MZVqMFdCl5ZLaE2HM=w1920-h950-rw)
+
+## Yleiset käyttötapaukset
+
+[User case 1]()
+[User case 2]()
 
 ## Yleiset toiminnalliset vaatimukset
 
