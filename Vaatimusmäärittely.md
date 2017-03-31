@@ -14,8 +14,6 @@ TTOS0100 Kurssin harjoitustyö
 * [Yleiset toiminnalliset vaatimukset](#palvelun-yleiset-toiminnaliset-vaatimukset)
 * [Yleiset ei-toiminnalliset vaatimukset](#palvelun-yleiset-ei-toiminnalliset-vaatimukset)
 * [Ominaisuudet](#yleiset-ominaisuudet-ja-testitapaukset)
-* [Tärkeimmät ominaisuudet](#t%C3%A4rkeimm%C3%A4t-ominaisuudet)
-* [Testitapaukset](#testitapaukset)
 * [MockUp-prototyyppi](#mockup-prototyyppi)
 
 ## Johdanto
@@ -103,10 +101,6 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 ### [Ominaisuudet](https://github.com/Puurtsa/delete-this-repo/wiki/Ominaisuudet)
 
 ### [Testitapaukset]()
-
-## Tärkeimmät ominaisuudet
-
-## Testitapaukset
 
 ## MockUp-prototyyppi
 
