@@ -31,7 +31,23 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ## Sidosryhmät ja profiilikuvaukset
 
+## Asiakaspolut
 
+## Yleiset käyttötapaukset
+
+## Touchpoint-kuva
+
+## Yleiset toiminnalliset vaatimukset
+
+## Yleiset ei-toiminnalliset vaatimukset
+
+## Tärkeimmät ominaisuudet
+
+## Testitapaukset
+
+## MockUp-prototyyppi
+
+##
 
 
 #### Tiedot
