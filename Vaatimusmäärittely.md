@@ -11,9 +11,9 @@ TTOS0100 Kurssin harjoitustyö
 * [Asiakaspolku](#asiakaspolku)
 * [Touchpoint-kuva](#touchpoint-kuva)
 * [Yleiset käyttötapaukset](#yleiset-k%C3%A4ytt%C3%B6tapaukset)
-* [Ominaisuudet](#yleiset-ominaisuudet-ja-testitapaukset)
 * [Yleiset toiminnalliset vaatimukset](#yleiset-toiminnalliset-vaatimukset)
 * [Yleiset ei-toiminnalliset vaatimukset](#yleiset-ei-toiminnalliset-vaatimukset)
+* [Ominaisuudet](#yleiset-ominaisuudet-ja-testitapaukset)
 * [Tärkeimmät ominaisuudet](#t%C3%A4rkeimm%C3%A4t-ominaisuudet)
 * [Testitapaukset](#testitapaukset)
 * [MockUp-prototyyppi](#mockup-prototyyppi)
@@ -61,13 +61,13 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ## Yleiset ominaisuudet ja testitapaukset
 
-### Ominaisuudet
-
-### Testitapaukset
-
 ## Yleiset toiminnalliset vaatimukset
 
 ## Yleiset ei-toiminnalliset vaatimukset
+
+### Ominaisuudet
+
+### Testitapaukset
 
 ## Tärkeimmät ominaisuudet
 
