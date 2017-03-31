@@ -4,7 +4,7 @@ TTOS0100 Kurssin harjoitustyö
 
 ## Sisällysluettelo
 
-* [Johdanto](#Johdanto)
+* [Johdanto](#johdanto)
 * [Palvelukuvaus](#Palvelukuvaus)
 * [Asiakastarina](https://github.com/Puurtsa/delete-this-repo/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](vaatimusmaarittely)
