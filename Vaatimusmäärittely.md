@@ -7,11 +7,11 @@ TTOS0100 Kurssin harjoitustyö
 * [Johdanto](#johdanto)
 * [Palvelukuvaus](#palvelukuvaus)
 * [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](#sidosryhmätjaprofiilikuvaukset)
+* [Sidosryhmät ja profiilikuvaukset](#sidosryhmät_ja_profiilikuvaukset)
 * [Asiakaspolut](#asiakaspolut)
-* [Yleiset käyttötapaukset](#yleisetkäyttötapaukset)
+* [Yleiset käyttötapaukset](#yleiset_käyttötapaukset)
 * [Touchpoint-kuva](#touchpoint-kuva)
-* [Yleiset toiminnalliset vaatimukset](#yleiset toiminnalliset vaatimukset)
+* [Yleiset toiminnalliset vaatimukset](#yleiset_toiminnalliset vaatimukset)
 * [Yleiset ei-toiminnalliset vaatimukset](#yleiset ei-toiminnalliset vaatimukset)
 * [Tärkeimmät ominaisuudet](#tärkeimmät ominaisuudet)
 * [Testitapaukset](#testitapaukset)
@@ -29,7 +29,7 @@ Tehtäväksi on langennut suunnitella palvelu, jonka tarkoitus olisi sähköist�
 
 Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytetyönsä siihen pisteeseen, että se on hänen mielestään valmis arvioitavaksi. Opiskelija lähettää työnsä opinnäytetyön ohjaajalle, joka taas puolestaan lähettää työstä kopiot niin ohjaajille kuin myös vertaisille arvioitavaksi. Opiskelija tekee työstään myös itsearvioinnin. Aika kuluu, kunnes eräänä päivänä opiskelija saa tietää työnsä lopullisen arvosanan.
 
-##
+## Sidosryhmät ja profiilikuvaukset
 
 
 
