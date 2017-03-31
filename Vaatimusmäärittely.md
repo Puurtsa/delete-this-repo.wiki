@@ -100,7 +100,7 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ## Yleiset ominaisuudet ja testitapaukset
 
-### [Ominaisuudet]()
+### [Ominaisuudet](https://github.com/Puurtsa/delete-this-repo/wiki/Ominaisuudet)
 
 ### [Testitapaukset]()
 
