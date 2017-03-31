@@ -100,7 +100,7 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ### [Ominaisuudet](https://github.com/Puurtsa/delete-this-repo/wiki/Ominaisuudet)
 
-### [Testitapaukset]()
+### [Testitapaukset](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset)
 
 ## MockUp-prototyyppi
 
@@ -114,9 +114,5 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 #### Tiedot
 
-
-
 * Puurtsa
-* Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
-* [Linkki esimerkkivaatimusmäärittelyyn] (vaatimusmaarittely2)
+* Versionumero 6.1
