@@ -8,7 +8,7 @@ TTOS0100 Kurssin harjoitustyö
 * [Palvelukuvaus](vaatimusmaarittely)
 * [Asiakastarina](vaatimusmaarittely)
 * [Sidosryhmät ja profiilikuvaukset](vaatimusmaarittely)
-* [Asiakaspolut(vaatimusmaarittely)
+* [Asiakaspolut](vaatimusmaarittely)
 * [Yleiset käyttötapaukset](vaatimusmaarittely)
 * [Touchpoint-kuva](vaatimusmaarittely)
 * [Yleiset toiminnalliset vaatimukset](vaatimusmaarittely)
