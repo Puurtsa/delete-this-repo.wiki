@@ -4,7 +4,7 @@ TTOS0100 Kurssin harjoitustyö
 
 ## Sisällysluettelo
 
-* [Linkki vaatimusmäärittelyyn] (Johdatus)
+* [Johdatus] (vaatimusmaarittely)
 * [Linkki vaatimusmäärittelyyn] (Palvelukuvaus)
 * [Linkki vaatimusmäärittelyyn] (Asiakastarina)
 * [Linkki vaatimusmäärittelyyn] (Sidosryhmät ja profiilikuvaukset)
