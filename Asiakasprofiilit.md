@@ -51,7 +51,7 @@ Välineet ja vehkeet: Ollut siitä asti kun ensimmäinen koira lähetettiin maat
 
 * Pentti Jyyrä
 * Opettaja/Diplomi-insinööri
-* Tarkka ja tarkkaileva opettaja. Silmät selässä, häneltä ei jää huomaamatta mikään virhe. "Aina löytyy korjattavaa" -Pentti tapaa sanoa. Erinomainen laadun suhteen ohjaamaan opinnäytetyöntekoa ja sen arvioimisen kannalta.
+* Tarkka ja tarkkaileva opettaja. Silmät selässä, häneltä ei jää huomaamatta mikään virhe. "Aina löytyy korjattavaa" -Pentti tapaa sanoa. Erinomainen laaduntarkkailun suhteen. hyvä ohjaamaan opinnäytetyöntekoa, ja hyvä vaihtoehto sen arvioimisen kannalta.
 
 Ryhmä/Segmentti: Ohjaaja/Opettaja
 
