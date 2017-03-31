@@ -1,6 +1,4 @@
-TTOS0100 Kurssin harjoitustyö HT0
-
-
+TTOS0100 Kurssin harjoitustyö
 
 # Vaatimusmäärittely
 
