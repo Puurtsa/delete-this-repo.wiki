@@ -6,7 +6,7 @@ TTOS0100 Kurssin harjoitustyö
 
 * [Johdanto](vaatimusmaarittely)
 * [Palvelukuvaus](vaatimusmaarittely)
-* [Asiakastarina](vaatimusmaarittely)
+* [Asiakastarina](https://github.com/Puurtsa/delete-this-repo/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](vaatimusmaarittely)
 * [Asiakaspolut](vaatimusmaarittely)
 * [Yleiset käyttötapaukset](vaatimusmaarittely)
