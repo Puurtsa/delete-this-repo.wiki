@@ -53,3 +53,13 @@ Testi|Tulos|
 | Käyttäjä on täyttänyt kaikki kohdat ja painaa "lähetä arviointi" | Käyttäjältä kysytään oletko varma |
 | käyttäjä painaa "ei" | pääsee takaisin muokkaamaan arviointia |
 | käyttäjä painaa "kyllä" | käyttäjän itsearvionti on tallennettu |
+
+## Testitapaus5: Kieltenvaihto testi
+| Testi | Tulos |
+| --- | --- |
+| Käyttäjä kirjautuu sivuille oletuskiellellään | Sivuilla näyttäisi kieli olevan oikea |
+| Käyttäjä painaa nappia, jossa lukee kielet | Käyttäjä ohjataan sivulle jossa hän pääsee valitsemaan haluamansa kielen |
+| Käyttäjä valitsee englannin | Websites are now in english! |
+| Käyttäjä haluaa vaihtaa kielen takaisin Suomenkieleksi ja menee uudelleen kielet -sivulle, ja valitsee suomenkielen. | | | Käyttäjälle tulee ilmoitus että suomenkieli valittu ja hänet ohjataan etusivulle. | 
+| Käyttäjä haluaa vaihtaa kielensä ruotsiksi | De är i svenska ny! |
+| Käyttäjä vaihtaa kielensä takaisin suomeksi | Kielenvaihto onnistui, kielet ok! |
