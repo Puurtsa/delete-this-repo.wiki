@@ -39,6 +39,32 @@ Välineet/Vehkeet: Löytyy, vaikka välillä polttaa päreensä niihin.
 
 * Jorma Scheilingsteiger
 * Opettaja/Professori
-*V arsinainen Intellektuelli. Saattaa viettää päiväkausia projektin ääressä tai löytää itsensä area 51:n ufon tutkimuskeskuksesta havaji-paidassa. Koskaan ei tiedä mitä Scheilingsteigerin päässä raksuttaa. Hallitsee hommansa vaikka käyttääkin omia konstejaan, uskoo saavansa oppilaat valmistumaan.
+*Varsinainen Intellektuelli. Saattaa viettää päiväkausia projektin ääressä tai löytää itsensä area 51:n ufon tutkimuskeskuksesta havaji-paidassa. Koskaan ei tiedä mitä Scheilingsteigerin päässä raksuttaa. Hallitsee hommansa vaikka käyttääkin omia konstejaan, uskoo saavansa oppilaat valmistumaan.
+
+Ryhmä/Segmentti: Ohjaaja/Opettaja
 
 Välineet ja vehkeet: Ollut siitä asti kun ensimmäinen koira lähetettiin maatakiertävälle radalle.
+
+#Profiili5
+
+![http://image.prntscr.com/image/453734adfe3e4a92aa4ae9e44c6846ca.png](http://image.prntscr.com/image/453734adfe3e4a92aa4ae9e44c6846ca.png)
+
+* Pentti Jyyrä
+* Opettaja/Diplomi-insinööri
+* Tarkka ja tarkkaileva opettaja. Silmät selässä, häneltä ei jää huomaamatta mikään virhe. "Aina löytyy korjattavaa" -Pentti tapaa sanoa. Erinomainen laadun suhteen ohjaamaan opinnäytetyöntekoa ja sen arvioimisen kannalta.
+
+Ryhmä/Segmentti: Ohjaaja/Opettaja
+
+Välineet ja vehkeet: Työskennellyt IT-alalla pitkään, ja vehkeitähän löytyy.
+
+#Profiili6
+
+![http://image.prntscr.com/image/25dfed1607ba415f85caa5de77766da7.png](http://image.prntscr.com/image/25dfed1607ba415f85caa5de77766da7.png)
+
+*Uolevi Bonjour
+*Johdon assistentti yrityksessä Hupsistakeikkaa OY
+* Tietää tarkalleen sen, että jos sähköisestä arviointijärjestelmästä tulee hyvä, niin siitä tulee myös yritykselle hyvä. Tarkoituksena arvioida firman laajennuksen johdosta uusia koulutettavia henkilöitä, mutta paperiarviointi vie aikaa, ja tälle hattutemppuilijalle aika on rahaa, joten päätti tilata palvelun.
+
+Ryhmä/Segmentti: Tilaaja/Yrittäjä
+
+Välineet ja vehkeet: Vehkeitä löytyy ja jonkun verran homma hallussa kokemuksen ansioista.
