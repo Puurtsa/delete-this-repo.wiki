@@ -7,7 +7,7 @@ TTOS0100 Kurssin harjoitustyö
 * [Johdanto](#johdanto)
 * [Palvelukuvaus](#palvelukuvaus)
 * [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](#sidosryhmät_ja_profiilikuvaukset)
+* [Sidosryhmät ja profiilikuvaukset](#sidosryhm%C3%A4t-ja-profiilikuvaukset)
 * [Asiakaspolut](#asiakaspolut)
 * [Yleiset käyttötapaukset](#yleiset_käyttötapaukset)
 * [Touchpoint-kuva](#touchpoint-kuva)
