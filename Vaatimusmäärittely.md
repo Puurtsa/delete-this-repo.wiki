@@ -36,7 +36,7 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 |Suomenpystykorva |30 |
 |Saksanpaimenkoira|50 |
 
-| Profiili   | Toimenkuva       | Nimi     |            Rooli |
+|Profiili|Toimenkuva|Nimi|Rooli|
 | ---------- | ---------------- | --------------------------- |
 | Profiili 1 | Opiskelija       | Pate     |     ONT:n tekijä |
 | Profiili 2 | Opiskelija       | Jussi    | Vertaisarvijoija |
