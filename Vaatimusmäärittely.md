@@ -35,12 +35,12 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 |:---------|--:|
 |Suomenpystykorva |30 |
 |Saksanpaimenkoira|50 |
-* |Profiili 1| - |Opiskelija| -  |Pate| - |ONT:n tekijä|
-* |Profiili 2| - |Opiskelija -  |Jussi| - |Vertaisarvijoija|
-* |Profiili 3| - |Opettaja| - |Jorma| - |Ohjaaja|
-* |Profiili 4| - |Opettaja| - |Pentti| - |Ohjaaja| 
-* |Profiili 5| - |Koulutusvastaava| - |Karoliina| - |KV|
-* |Profiili 6| - |Asiakas| - |Uolevi| - |Tilaaja|
+|Profiili 1|Opiskelija|Pate|ONT:n tekijä|
+|Profiili 2||Opiskelija|Jussi|Vertaisarvijoija|
+|Profiili 3|Opettaja|Jorma|Ohjaaja|
+|Profiili 4|Opettaja|Pentti|Ohjaaja| 
+|Profiili 5|Koulutusvastaava|Karoliina|KV|
+|Profiili 6|Asiakas|Uolevi|Tilaaja|
 
 ### Sidosryhmäkartta
 
