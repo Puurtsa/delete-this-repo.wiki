@@ -11,6 +11,7 @@ TTOS0100 Kurssin harjoitustyö
 * [Asiakaspolku](#asiakaspolku)
 * [Touchpoint-kuva](#touchpoint-kuva)
 * [Yleiset käyttötapaukset](#yleiset-k%C3%A4ytt%C3%B6tapaukset)
+* [Ominaisuudet] (#yleiset-ominaisuudet-ja-testitapaukset)
 * [Yleiset toiminnalliset vaatimukset](#yleiset-toiminnalliset-vaatimukset)
 * [Yleiset ei-toiminnalliset vaatimukset](#yleiset-ei-toiminnalliset-vaatimukset)
 * [Tärkeimmät ominaisuudet](#t%C3%A4rkeimm%C3%A4t-ominaisuudet)
@@ -57,6 +58,12 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 ## Yleiset käyttötapaukset
 
 * ### [Salasanan vaihto & Työn arviointi](https://github.com/Puurtsa/delete-this-repo/wiki/User-Cases)
+
+## Yleiset ominaisuudet ja testitapaukset
+
+### Ominaisuudet
+
+### Testitapaukset
 
 ## Yleiset toiminnalliset vaatimukset
 
