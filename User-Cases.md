@@ -14,4 +14,4 @@
 
 ![https://lh5.googleusercontent.com/50sMhsMyuKEUEuKfH2CYI03E8RbjCMmqjmfnL6bQM-hjFuj5JlJLxcJO_e3eNTP9Ej0-QF3H92j4PMc=w1920-h950-rw](https://lh5.googleusercontent.com/50sMhsMyuKEUEuKfH2CYI03E8RbjCMmqjmfnL6bQM-hjFuj5JlJLxcJO_e3eNTP9Ej0-QF3H92j4PMc=w1920-h950-rw)
 
-![Back to main page](https://github.com/Puurtsa/delete-this-repo/wiki/vaatimusm%C3%A4%C3%A4rittely)
+![Back to main page](#Vaatimusmäärittely)
