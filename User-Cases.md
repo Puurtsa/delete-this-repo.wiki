@@ -4,9 +4,9 @@
 * [Opinnäytetyön arviointi](#user-case-2-opinn%C3%A4ytety%C3%B6n-arviointi)
 
 
-## User case 1. Salasanan vaihto
+## User case 1. Uuden salasanan luominen vanhan unohtuessa
 
-
+![https://lh6.googleusercontent.com/XuCnypO7_Yi1ZTZV0WCd1Ylw42cIllbbJQi9AMzSuBR31FEU_T1pDiF0YCQbL7eYodyYPArtcWVscos=w1920-h950-rw](https://lh6.googleusercontent.com/XuCnypO7_Yi1ZTZV0WCd1Ylw42cIllbbJQi9AMzSuBR31FEU_T1pDiF0YCQbL7eYodyYPArtcWVscos=w1920-h950-rw)
 
 
 
