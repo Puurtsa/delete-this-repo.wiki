@@ -1,15 +1,25 @@
-#Ominaisuus 1: Salasanan palautus
+* [Salasanan palautus](#ominaisuus-1-salasanan-palautus)
+* [Kielen vaihto](#ominaisuus-2-kielen-vaihto)
 
-##Kuvaus
+
+# Ominaisuus 1: Salasanan palautus
+
+## Kuvaus
 
 Unohditko salasanasi? Ei hätää! onneksi tämäkin palvelu on sen verran fiksusti koodattu että yhtenä ominaisuutena on salasanan palautus mikäli olet hajamielinen etkä muista salasanaasi.
 
 
-*![User case -käyttäjätapaus ominaisuudesta](https://github.com/Puurtsa/delete-this-repo/wiki/User-Cases#user-case-1-uuden-salasanan-luominen-vanhan-unohtuessa)
+*[User case -käyttäjätapaus ominaisuudesta](https://github.com/Puurtsa/delete-this-repo/wiki/User-Cases#user-case-1-uuden-salasanan-luominen-vanhan-unohtuessa)
 
 * Kuvassa tilanne kun asiakas on turhautunut eikä muista salasanaansa ja harkitsee vaihtamista.
-![https://drive.google.com/file/d/0BynV2BMHx9vKczJKMTJKVEp1a1U/view](https://drive.google.com/file/d/0BynV2BMHx9vKczJKMTJKVEp1a1U/view)
+![https://lh6.googleusercontent.com/0wsel2uCFDdJON8Bf8O8VkvD_4iTxiOR6cTK2r3TopdwWoCCUv5lIx5pgiEUy_CMTyOPE-DFEQ6Qcm8=w1920-h901-rw](https://lh6.googleusercontent.com/0wsel2uCFDdJON8Bf8O8VkvD_4iTxiOR6cTK2r3TopdwWoCCUv5lIx5pgiEUy_CMTyOPE-DFEQ6Qcm8=w1920-h901-rw)
 
 
 
-#Ominaisuus 2.
+# Ominaisuus 2: Kielen vaihto
+
+Tällä ominaisuudella pystyy vaihtamaan kieltä. toistaiseksi epäselvää monta kieltä todellisuudessa tarvitsee, mutta tässä ainakin on kolme hyvää esimerkkiä.
+
+![http://prnt.sc/eqrsu0](http://prnt.sc/eqrsu0)
+
+# Ominaisuus 3:
