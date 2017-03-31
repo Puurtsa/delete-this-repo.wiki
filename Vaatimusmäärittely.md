@@ -87,8 +87,8 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 | ETT003 |  Käyttäjätunnukset tilaajille vain Jamkin henkilöstön kautta                      |Tietoturva|
 | ETS001 |  Pystytään seuraamaan kuinka paljon resursseja järjestelmä vie                    |Suorituskyky|
 | ETS002 |  Toimii hitaammillakin laitteilla (kevyt käyttöiittymä)                           |Suorituskyky|
-| ETM001 |  Soveltuu tableteille ja puhelimille                                              |Käytettävyys|
-| ETM002 |  Tietokannan tulisi päivittyä mahd. nopeasti, reaaliajassa                        |Suorituskyky
+| ETM001 |  Soveltuu tableteille ja puhelimille                                              |Suorituskyky|
+| ETM002 |  Tietokannan tulisi päivittyä mahd. nopeasti, reaaliajassa                        |Käytettävyys|
 | ETM003 |  Pilvitietokannan tulisi olla helppokäyttöinen ja helposti saatavissa suuremmaksi |Yleinen|
 | ETM004 |  Rakenne olisi ns. mahdollissimman dynaaminen                                     |Yleinen|
 | ETM005 |  Afkissa tarpeeksi kauan -> istunnon aikakatkaisu                                 |Yleinen|
