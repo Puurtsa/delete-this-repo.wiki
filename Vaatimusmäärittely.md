@@ -85,6 +85,7 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ## Palvelun yleiset ei-toiminnalliset vaatimukset
 |Id|Vaatimuksen kuvaus|Kategoria|
+| --- | --- |
 | ETT001 |  Salattu yhteys                                                                   |Tietoturva|
 | ETT002 |  Autentikoidut käyttäjät, eli identiteetin varmistus                              |Tietoturva|
 | ETT003 |  Käyttäjätunnukset tilaajille vain Jamkin henkilöstön kautta                      |Tietoturva|
