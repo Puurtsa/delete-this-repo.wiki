@@ -94,15 +94,15 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 | ETM005 |  Afkissa tarpeeksi kauan -> istunnon aikakatkaisu                                 |Yleinen|
 | ETM006 |  Paljon varmuuskopioita ja backuppeja                                             |Luotettavuus|
 
-*ETT = ei-toiminnallinen tietoturvavaatimus
-*ETS = ei-toiminnallinen suorituskykyvaatimus
-*ETM = ei-toiminnallinen muu vaatimus
+* ETT = ei-toiminnallinen tietoturvavaatimus
+* ETS = ei-toiminnallinen suorituskykyvaatimus
+* ETM = ei-toiminnallinen muu vaatimus
 
 ## Yleiset ominaisuudet ja testitapaukset
 
-### Ominaisuudet
+### [Ominaisuudet]()
 
-### Testitapaukset
+### [Testitapaukset]()
 
 ## Tärkeimmät ominaisuudet
 
