@@ -56,6 +56,8 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ## Touchpoint-kuva
 
+![]()
+
 ## Yleiset toiminnalliset vaatimukset
 
 ## Yleiset ei-toiminnalliset vaatimukset
