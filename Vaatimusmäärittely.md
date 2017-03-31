@@ -59,11 +59,13 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 * ### [Salasanan vaihto & Työn arviointi](https://github.com/Puurtsa/delete-this-repo/wiki/User-Cases)
 
-## Yleiset ominaisuudet ja testitapaukset
-
 ## Yleiset toiminnalliset vaatimukset
 
+
+
 ## Yleiset ei-toiminnalliset vaatimukset
+
+## Yleiset ominaisuudet ja testitapaukset
 
 ### Ominaisuudet
 
