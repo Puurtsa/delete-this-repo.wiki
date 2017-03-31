@@ -1,6 +1,6 @@
 * [Salasanan palautus](#ominaisuus-1-salasanan-palautus)
 * [Kielen vaihto](#ominaisuus-2-kielen-vaihto)
-
+* [Opinnäytetyön arviointi](#ominaisuus-3-opinn%C3%A4ytety%C3%B6n-arvionti)
 
 # Ominaisuus 1: Salasanan palautus
 
