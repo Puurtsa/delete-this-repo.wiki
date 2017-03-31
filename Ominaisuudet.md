@@ -20,6 +20,6 @@ Unohditko salasanasi? Ei hätää! onneksi tämäkin palvelu on sen verran fiksu
 
 Tällä ominaisuudella pystyy vaihtamaan kieltä. toistaiseksi epäselvää monta kieltä todellisuudessa tarvitsee, mutta tässä ainakin on kolme hyvää esimerkkiä.
 
-![http://prnt.sc/eqrsu0](http://prnt.sc/eqrsu0)
+![http://image.prntscr.com/image/fcca119d8504437c95361d7ded0b6a08.png](http://image.prntscr.com/image/fcca119d8504437c95361d7ded0b6a08.png)
 
 # Ominaisuus 3:
