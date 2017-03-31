@@ -42,7 +42,7 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ![https://lh5.googleusercontent.com/L2wrhyUMiMv56NYKwAT1wWiocI7WVBw55mrUPBDYp-q_wZcT2zLr7SEPpFtGFi6uHNeb71Vc6REq1qk=w1920-h901](https://lh5.googleusercontent.com/L2wrhyUMiMv56NYKwAT1wWiocI7WVBw55mrUPBDYp-q_wZcT2zLr7SEPpFtGFi6uHNeb71Vc6REq1qk=w1920-h901)
 
-## Asiakaspolku
+### Asiakaspolku
 ![https://lh6.googleusercontent.com/-dT5Gl1T_NjmVdoQc9kjfJIh-igxqJFK_feovzmH6Uf-6zKzB-E-EqEC64AIgfEIj66fkziPRevmA5Y=w1920-h950](https://lh6.googleusercontent.com/-dT5Gl1T_NjmVdoQc9kjfJIh-igxqJFK_feovzmH6Uf-6zKzB-E-EqEC64AIgfEIj66fkziPRevmA5Y=w1920-h950)
 
 ### Palvelupolku asiakkaan näkökulmasta
