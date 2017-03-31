@@ -31,10 +31,7 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 ## Sidosryhmät ja profiilikuvaukset
 
 ### Asiakasprofiilit
-|Koirarotu|KPL|
-|:---------|--:|
-|Suomenpystykorva |30 |
-|Saksanpaimenkoira|50 |
+
 |Profiili 1|Opiskelija|Pate|ONT:n tekijä|
 |Profiili 2||Opiskelija|Jussi|Vertaisarvijoija|
 |Profiili 3|Opettaja|Jorma|Ohjaaja|
