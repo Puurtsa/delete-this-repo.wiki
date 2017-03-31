@@ -13,7 +13,7 @@ TTOS0100 Kurssin harjoitustyö
 * [Yleiset käyttötapaukset](#yleiset-k%C3%A4ytt%C3%B6tapaukset)
 * [Yleiset toiminnalliset vaatimukset](#palvelun-yleiset-toiminnaliset-vaatimukset)
 * [Yleiset ei-toiminnalliset vaatimukset](#palvelun-yleiset-ei-toiminnalliset-vaatimukset)
-* [Ominaisuudet](#yleiset-ominaisuudet-ja-testitapaukset)
+* [Ominaisuudet ja Testitapaukset](#yleiset-ominaisuudet-ja-testitapaukset)
 * [MockUp-prototyyppi](#mockup-prototyyppi)
 
 ## Johdanto
