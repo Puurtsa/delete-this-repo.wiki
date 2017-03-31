@@ -113,7 +113,7 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 [MockUp](https://www.fluidui.com/editor/live/)
 
-!(http://image.prntscr.com/image/f5e78bef557f47daa68f349f01aa1733.png)[http://image.prntscr.com/image/f5e78bef557f47daa68f349f01aa1733.png]
+![http://image.prntscr.com/image/f5e78bef557f47daa68f349f01aa1733.png](http://image.prntscr.com/image/f5e78bef557f47daa68f349f01aa1733.png)
 
 ##
 
