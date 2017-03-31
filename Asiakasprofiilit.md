@@ -13,9 +13,9 @@ Välineet ja vehkeet: Jonkin verran elektroniikkaa, ymmärtää tietotekniikasta
 
 ![http://image.prntscr.com/image/e71c8e86fe1e46189062d9556ef2ceb8.png](http://image.prntscr.com/image/e71c8e86fe1e46189062d9556ef2ceb8.png)
 
-*Jussi vehnäniitty
-*24v-Logistiikka-alan insinööriopiskelija
-*Maalaisena tietää mitä se on kun pitää pitkiä matkoja ravata tai odottaa paperien saapumista perillä. Kuuli palvelusta, joten päätti haluta vertaisarvioida kaverinsa työn kokemuksen ja tutustumisen vuoksi.
+*J ussi vehnäniitty
+* 24v-Logistiikka-alan insinööriopiskelija
+* Maalaisena tietää mitä se on kun pitää pitkiä matkoja ravata tai odottaa paperien saapumista perillä. Kuuli palvelusta, joten päätti haluta vertaisarvioida kaverinsa työn kokemuksen ja tutustumisen vuoksi.
 
 Segmentti/Ryhmä: Opiskelija (vertaisarvijoija)
 
@@ -25,9 +25,9 @@ Välineet/Vehkeet: Ei juurikaan löydy, pöytäkone winukka xp:llä ja vanhempi 
 
 ![http://image.prntscr.com/image/6d0712c3e01c4927a0e05a1427fd9b81.png](http://image.prntscr.com/image/6d0712c3e01c4927a0e05a1427fd9b81.png)
 
-*Karoliina Kivikankku
-*Opettaja/Lehtori Jamkilla
-*Haluaa potkia laiskoja oppilaita persuksille ja vauhdittaa vähänkin viivästyviä hommia. Kova laittamaan asioihin vauhtia. Hän ei arastele palautteessa ja hänen tarmokkuutensa jopa toimii.
+* Karoliina Kivikankku
+* Opettaja/Lehtori Jamkilla
+* Haluaa potkia laiskoja oppilaita persuksille ja vauhdittaa vähänkin viivästyviä hommia. Kova laittamaan asioihin vauhtia. Hän ei arastele palautteessa ja hänen tarmokkuutensa jopa toimii.
 
 Segmentti/Ryhmä: Koulutusvastaava
 
@@ -39,7 +39,7 @@ Välineet/Vehkeet: Löytyy, vaikka välillä polttaa päreensä niihin.
 
 * Jorma Scheilingsteiger
 * Opettaja/Professori
-*Varsinainen Intellektuelli. Saattaa viettää päiväkausia projektin ääressä tai löytää itsensä area 51:n ufon tutkimuskeskuksesta havaji-paidassa. Koskaan ei tiedä mitä Scheilingsteigerin päässä raksuttaa. Hallitsee hommansa vaikka käyttääkin omia konstejaan, uskoo saavansa oppilaat valmistumaan.
+* Varsinainen Intellektuelli. Saattaa viettää päiväkausia projektin ääressä tai löytää itsensä area 51:n ufon tutkimuskeskuksesta havaji-paidassa. Koskaan ei tiedä mitä Scheilingsteigerin päässä raksuttaa. Hallitsee hommansa vaikka käyttääkin omia konstejaan, uskoo saavansa oppilaat valmistumaan.
 
 Ryhmä/Segmentti: Ohjaaja/Opettaja
 
@@ -61,8 +61,8 @@ Välineet ja vehkeet: Työskennellyt IT-alalla pitkään, ja vehkeitähän löyt
 
 ![http://image.prntscr.com/image/25dfed1607ba415f85caa5de77766da7.png](http://image.prntscr.com/image/25dfed1607ba415f85caa5de77766da7.png)
 
-*Uolevi Bonjour
-*Johdon assistentti yrityksessä Hupsistakeikkaa OY
+* Uolevi Bonjour
+* Johdon assistentti yrityksessä Hupsistakeikkaa OY
 * Tietää tarkalleen sen, että jos sähköisestä arviointijärjestelmästä tulee hyvä, niin siitä tulee myös yritykselle hyvä. Tarkoituksena arvioida firman laajennuksen johdosta uusia koulutettavia henkilöitä, mutta paperiarviointi vie aikaa, ja tälle hattutemppuilijalle aika on rahaa, joten päätti tilata palvelun.
 
 Ryhmä/Segmentti: Tilaaja/Yrittäjä
