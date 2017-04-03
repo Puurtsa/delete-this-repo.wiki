@@ -13,7 +13,7 @@ Välineet ja vehkeet: Jonkin verran elektroniikkaa, ymmärtää tietotekniikasta
 
 ![http://image.prntscr.com/image/e71c8e86fe1e46189062d9556ef2ceb8.png](http://image.prntscr.com/image/e71c8e86fe1e46189062d9556ef2ceb8.png)
 
-*J ussi vehnäniitty
+* Jussi vehnäniitty
 * 24v-Logistiikka-alan insinööriopiskelija
 * Maalaisena tietää mitä se on kun pitää pitkiä matkoja ravata tai odottaa paperien saapumista perillä. Kuuli palvelusta, joten päätti haluta vertaisarvioida kaverinsa työn kokemuksen ja tutustumisen vuoksi.
 
