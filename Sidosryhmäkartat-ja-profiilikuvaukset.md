@@ -1,1 +1,0 @@
-https://github.com/Puurtsa/delete-this-repo/wiki/Vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4t-ja-profiilikuvaukset
