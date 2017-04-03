@@ -53,7 +53,7 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ## Touchpoint-kuva
 
-![]()
+![http://i.imgur.com/wPwtz3s.png](http://i.imgur.com/wPwtz3s.png)
 
 ## Yleiset käyttötapaukset
 ### [Salasanan vaihto & Työn arviointi](https://github.com/Puurtsa/delete-this-repo/wiki/User-Cases)
