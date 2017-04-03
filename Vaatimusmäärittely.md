@@ -105,32 +105,6 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ### [Ominaisuudet](https://github.com/Puurtsa/delete-this-repo/wiki/Ominaisuudet)
 
-# Ominaisuus 1: Salasanan palautus
-
-## Kuvaus
-
-Unohditko salasanasi? Ei hätää! onneksi tämäkin palvelu on sen verran fiksusti koodattu että yhtenä ominaisuutena on salasanan palautus mikäli olet hajamielinen etkä muista salasanaasi.
-
-
-*[User case -käyttäjätapaus ominaisuudesta](https://github.com/Puurtsa/delete-this-repo/wiki/User-Cases#user-case-1-uuden-salasanan-luominen-vanhan-unohtuessa)
-
-* Kuvassa tilanne kun asiakas on turhautunut eikä muista salasanaansa ja harkitsee vaihtamista.
-![http://i.imgur.com/cLRVcam.png](http://i.imgur.com/cLRVcam.png)
-
-# Ominaisuus 2: Kielen vaihto
-
-Tällä ominaisuudella pystyy vaihtamaan kieltä. toistaiseksi epäselvää monta kieltä todellisuudessa tarvitsee, mutta tässä ainakin on kolme hyvää esimerkkiä.
-
-![http://image.prntscr.com/image/fcca119d8504437c95361d7ded0b6a08.png](http://image.prntscr.com/image/fcca119d8504437c95361d7ded0b6a08.png)
-
-
-# Ominaisuus 3: Opinnäytetyön arvionti
-
-Tällä ominaisuudella pystyt arvioimaan opinnäytetyötä vaivattomasti, nykyaikaisesti sekä sähköisesti, missä oikeastaan koko palvelussa idea onkin.
-
-
-![http://image.prntscr.com/image/0a780ae38bb14678be2ac53616bdd118.png](http://image.prntscr.com/image/0a780ae38bb14678be2ac53616bdd118.png)
-
 ### [Testitapaukset](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset)
 
 * [Testitapaus 1](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset#testitapaus1-kirjautuminen)
