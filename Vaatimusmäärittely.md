@@ -135,11 +135,11 @@ Tällä ominaisuudella pystyt arvioimaan opinnäytetyötä vaivattomasti, nykyai
 
 ### [Testitapaukset](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset)
 
-[Testitapaus 1](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset#testitapaus1-kirjautuminen)
-[Testitapaus 2](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset#testitapaus2-salasanan-vaihtaminen)
-[Testitapaus 3](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset#testitapaus3-viestin-l%C3%A4hett%C3%A4minen)
-[Testitapaus 4](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset#testitapaus4-itsearviointi)
-[Testitapaus 5](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset#testitapaus5-kieltenvaihto-testi)
+* [Testitapaus 1](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset#testitapaus1-kirjautuminen)
+* [Testitapaus 2](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset#testitapaus2-salasanan-vaihtaminen)
+* [Testitapaus 3](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset#testitapaus3-viestin-l%C3%A4hett%C3%A4minen)
+* [Testitapaus 4](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset#testitapaus4-itsearviointi)
+* [Testitapaus 5](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset#testitapaus5-kieltenvaihto-testi)
 
 ## MockUp-prototyyppi
 
