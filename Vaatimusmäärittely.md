@@ -57,8 +57,15 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ## Yleiset käyttötapaukset
 ### [Salasanan vaihto & Työn arviointi](https://github.com/Puurtsa/delete-this-repo/wiki/User-Cases)
-#
-#
+
+## User case 1. Uuden salasanan luominen vanhan unohtuessa
+
+![http://i.imgur.com/EK8xSOK.png](http://i.imgur.com/EK8xSOK.png)
+
+## User case 2. Opinnäytetyön arviointi
+
+![http://i.imgur.com/M8sH9xi.png](http://i.imgur.com/M8sH9xi.png)
+
 ## Palvelun yleiset toiminnaliset vaatimukset
 
 |Id|Vaatimuksen kuvaus|
