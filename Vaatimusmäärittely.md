@@ -131,7 +131,7 @@ Tällä ominaisuudella pystyy vaihtamaan kieltä. toistaiseksi epäselvää mont
 Tällä ominaisuudella pystyt arvioimaan opinnäytetyötä vaivattomasti, nykyaikaisesti sekä sähköisesti, missä oikeastaan koko palvelussa idea onkin.
 
 
-![http://image.prntscr.com/image/fcca119d8504437c95361d7ded0b6a08.png](http://image.prntscr.com/image/fcca119d8504437c95361d7ded0b6a08.png)
+![http://image.prntscr.com/image/0a780ae38bb14678be2ac53616bdd118.png](http://image.prntscr.com/image/0a780ae38bb14678be2ac53616bdd118.png)
 
 ### [Testitapaukset](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset)
 
