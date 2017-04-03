@@ -154,4 +154,4 @@ Tällä ominaisuudella pystyt arvioimaan opinnäytetyötä vaivattomasti, nykyai
 #### Tiedot
 
 * Puurtsa
-* Versionumero 6.1
+* Versionumero 6.2
