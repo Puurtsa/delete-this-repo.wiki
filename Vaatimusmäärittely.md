@@ -49,8 +49,6 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ![http://image.prntscr.com/image/04936eb6c96d407e8ee2531cab795846.png](http://image.prntscr.com/image/04936eb6c96d407e8ee2531cab795846.png)
 
-![]()
-
 ## Touchpoint-kuva
 
 ![http://i.imgur.com/wPwtz3s.png](http://i.imgur.com/wPwtz3s.png)
