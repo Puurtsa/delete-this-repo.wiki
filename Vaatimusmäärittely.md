@@ -41,19 +41,19 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 ### Sidosryhmäkartta
 
-![https://lh5.googleusercontent.com/L2wrhyUMiMv56NYKwAT1wWiocI7WVBw55mrUPBDYp-q_wZcT2zLr7SEPpFtGFi6uHNeb71Vc6REq1qk=w1920-h901](https://lh5.googleusercontent.com/L2wrhyUMiMv56NYKwAT1wWiocI7WVBw55mrUPBDYp-q_wZcT2zLr7SEPpFtGFi6uHNeb71Vc6REq1qk=w1920-h901)
+![http://image.prntscr.com/image/f36ae2856ebe44bd95d7432ce51b2e20.png](http://image.prntscr.com/image/f36ae2856ebe44bd95d7432ce51b2e20.png)
 
 ## Asiakaspolku
 
 ### Palvelupolku asiakkaan näkökulmasta
 
-![https://lh6.googleusercontent.com/-dT5Gl1T_NjmVdoQc9kjfJIh-igxqJFK_feovzmH6Uf-6zKzB-E-EqEC64AIgfEIj66fkziPRevmA5Y=w1920-h950](https://lh6.googleusercontent.com/-dT5Gl1T_NjmVdoQc9kjfJIh-igxqJFK_feovzmH6Uf-6zKzB-E-EqEC64AIgfEIj66fkziPRevmA5Y=w1920-h950)
+![http://image.prntscr.com/image/04936eb6c96d407e8ee2531cab795846.png](http://image.prntscr.com/image/04936eb6c96d407e8ee2531cab795846.png)
 
 ![]()
 
 ## Touchpoint-kuva
 
-![https://lh4.googleusercontent.com/C-NoE4FsYh3YrzEdMxB8RAJ0IAEiubGuCCty9tfDUW78jWu-UZknxS7hznmtO5MZVqMFdCl5ZLaE2HM=w1920-h950-rw](https://lh4.googleusercontent.com/C-NoE4FsYh3YrzEdMxB8RAJ0IAEiubGuCCty9tfDUW78jWu-UZknxS7hznmtO5MZVqMFdCl5ZLaE2HM=w1920-h950-rw)
+![]()
 
 ## Yleiset käyttötapaukset
 ### [Salasanan vaihto & Työn arviointi](https://github.com/Puurtsa/delete-this-repo/wiki/User-Cases)
