@@ -12,6 +12,6 @@
 
 ## User case 2. Opinnäytetyön arviointi
 
-![https://lh5.googleusercontent.com/50sMhsMyuKEUEuKfH2CYI03E8RbjCMmqjmfnL6bQM-hjFuj5JlJLxcJO_e3eNTP9Ej0-QF3H92j4PMc=w1920-h950-rw](https://lh5.googleusercontent.com/50sMhsMyuKEUEuKfH2CYI03E8RbjCMmqjmfnL6bQM-hjFuj5JlJLxcJO_e3eNTP9Ej0-QF3H92j4PMc=w1920-h950-rw)
+![http://i.imgur.com/M8sH9xi.png](http://i.imgur.com/M8sH9xi.png)
 
 [UP](#yleiset-k%C3%A4ytt%C3%B6tapaukset)
