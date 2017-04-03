@@ -104,9 +104,9 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 ## Yleiset ominaisuudet ja testitapaukset
 
 ### [Ominaisuudet](https://github.com/Puurtsa/delete-this-repo/wiki/Ominaisuudet)
-[Ominaisuus1](https://github.com/Puurtsa/delete-this-repo/wiki/Ominaisuudet#ominaisuus-1-salasanan-palautus)
-[Ominaisuus2](https://github.com/Puurtsa/delete-this-repo/wiki/Ominaisuudet#ominaisuus-2-kielen-vaihto)
-[Ominaisuus3](https://github.com/Puurtsa/delete-this-repo/wiki/Ominaisuudet#ominaisuus-3-opinn%C3%A4ytety%C3%B6n-arvionti)
+* [Ominaisuus1](https://github.com/Puurtsa/delete-this-repo/wiki/Ominaisuudet#ominaisuus-1-salasanan-palautus)
+* [Ominaisuus2](https://github.com/Puurtsa/delete-this-repo/wiki/Ominaisuudet#ominaisuus-2-kielen-vaihto)
+* [Ominaisuus3](https://github.com/Puurtsa/delete-this-repo/wiki/Ominaisuudet#ominaisuus-3-opinn%C3%A4ytety%C3%B6n-arvionti)
 
 ### [Testitapaukset](https://github.com/Puurtsa/delete-this-repo/wiki/Testitapaukset)
 
