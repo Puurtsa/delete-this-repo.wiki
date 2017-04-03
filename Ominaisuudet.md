@@ -12,7 +12,7 @@ Unohditko salasanasi? Ei hätää! onneksi tämäkin palvelu on sen verran fiksu
 *[User case -käyttäjätapaus ominaisuudesta](https://github.com/Puurtsa/delete-this-repo/wiki/User-Cases#user-case-1-uuden-salasanan-luominen-vanhan-unohtuessa)
 
 * Kuvassa tilanne kun asiakas on turhautunut eikä muista salasanaansa ja harkitsee vaihtamista.
-![http://imgur.com/cLRVcam](http://imgur.com/cLRVcam)
+![http://i.imgur.com/cLRVcam.png](http://i.imgur.com/cLRVcam.png)
 
 
 
