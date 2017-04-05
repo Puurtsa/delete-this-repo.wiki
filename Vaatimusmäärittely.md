@@ -59,9 +59,9 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 
 [Opinnäytetyön lataaminen palveluun](https://github.com/Puurtsa/delete-this-repo/wiki/K%C3%A4ytt%C3%B6tapaus-1)
 
-### User case 2. Opinnäytetyön arviointi
+### User case 2. 
 
-![http://i.imgur.com/M8sH9xi.png](http://i.imgur.com/M8sH9xi.png)
+[Opinnäytetyön arviointi](https://github.com/Puurtsa/delete-this-repo/wiki/K%C3%A4ytt%C3%B6tapaus-2)
 
 ## Palvelun yleiset toiminnaliset vaatimukset
 
