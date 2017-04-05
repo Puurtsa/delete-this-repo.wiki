@@ -27,4 +27,4 @@
 
 ![http://i.imgur.com/M8sH9xi.png](http://i.imgur.com/M8sH9xi.png)
 
-[UP](#yleiset-k%C3%A4ytt%C3%B6tapaukset)
+[UP](#k%C3%A4ytt%C3%B6tapaus-2)
