@@ -1,4 +1,4 @@
-# Käyttötapaus 2
+# User case 1: Opinnäytetyön lähettäminen palveluun
 * Opiskelija lähettää valmiiksi saaneen opinnäytetyönsä palveluun, jolloin arvioijat henkilöt pääsevät arvioimaan opinnäytetyötä.
 * Laatija: Antti Puurtinen
 # Vaiheet
