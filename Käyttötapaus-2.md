@@ -5,23 +5,25 @@
 * [Kuva opinnäytetyön arviointiprosessista](#user-case-2-opinn%C3%A4ytety%C3%B6n-arviointi)
 
 # Vaiheet
-1. Arvioija saa sähköpostiin ilmoitukse, että opinnäytetyö on valmiina arvioitavaksi.
-2. Opiskelija kirjautuu sisään tunnuksillaan.
-3. Opiskelija klikkaa "Opinnäytetyö" välilehteä ja navigoi sieltä "opinnäytetyön palautus"
-4. Palvelu pyytää nyt lisäämään liitettä. Opiskelija littää työnsä. 
-5. Opiskelija liittää työnsä Tietokoneensa kovalevyltä, ja painaa ok, täyttäen samalla kentät joihin vaaditaan lisätietoja.
-6. Palvelu vastaanottaa työn ja jakaa sen eteenpäin, jotta arvioijat pääsevät arvioimaan.
-7. Palvelu ilmoittaa opiskelijalle että työn palautus onnistui.
-8. Opiskelija näkee ilmoituksen myös sähköpostistaan.
-9. Opiskelija kirjautuu ulos.
+1. Arvioiva palvelun käyttäjä saa sähköpostiinsa viestin, että oppilaan opinnäytetyö on valmiina arvioitavaksi.
+2. Arvioija kirjautuu opinnäytetyönarviointi palveluun.
+3. Arvioija näkee että työ on arvioimaton hänen osaltaan ja hän voi arvioida sen.
+4. Arvioija klikkaa "lataa työ", jolloin selain käynnistää latauksen. 
+5. Arvioija lukee työn ajatuksella pariin kertaan.
+6. Arvioija on lukenut työn ja aloittaa työn arvioinnin klikkaamalla arviointi painiketta palvelussa. Palvelin ohjaa arvijoijan uudelle sivulle.
+7. Sivulla arvijoija lisää tekstiä vaadittuihin kenttiin, ja merkitsee rastilla arvosanat.
+8. Arvioitua työn, arvioija lähettää arvioinnin.
+9. Palvelu ilmoittaa että arviointi on lähetetty ja on nyt myös työn tekijän nähtävissä.
+10. Arvioija palaa etusivulle ja kirjautuu ulos.
 
 # Poikkeukset
-* Opiskelija ei pääse palveluun sisään väärän käyttäjätunnuksen tai salasanan takia.
-* Opiskelija lataa tiedostomuodon jota palvelin ei tue/tunnista.
-* Yhteys opiskelijan ja palvelimen välillä katkeaa.
+* Arvioija ei pääse palveluun sisään väärän käyttäjätunnuksen tai salasanan takia.
+* Arvioija ei pysty avaamaan tiedostomuotoa, esimerkiksi ohjelmien versioiden erojen takia.
+* Arvioijan arviointi keskeytyy tallentamattomana, jolloin arvioija joutuu jatkaa siitä kohtaa mihin viimeeksi tallensi keskeneräisen arviointinsa.
+*arvioija yrittää palauttaa arvioinnin, jossa ei ole kaikkia vaadittuja kenttiä täytetty/arvosanoja jätetty rastittamatta.
 
 # Lopputulos
-* Opiskelija on lähettänyt työnsä onnistuneesti palvelimelle. Työ on arvostelijoiden luettavissa ja arvosteltavissa.
+* Opinnäytetyön arvioija on saanut arvioitua työn, lähetettyä sen, ja opinnäytetyön tekijä näkee arvioinnin palvelusta.
 
 ## User case 2: Opinnäytetyön arviointi
 
