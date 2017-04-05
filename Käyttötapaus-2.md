@@ -5,7 +5,7 @@
 * [Kuva opinnäytetyön arviointiprosessista](#user-case-2-opinn%C3%A4ytety%C3%B6n-arviointi)
 
 # Vaiheet
-1. Opiskelija avaa opinnäytetyönarviointi palvelun.
+1. Arvioija saa sähköpostiin ilmoitukse, että opinnäytetyö on valmiina arvioitavaksi.
 2. Opiskelija kirjautuu sisään tunnuksillaan.
 3. Opiskelija klikkaa "Opinnäytetyö" välilehteä ja navigoi sieltä "opinnäytetyön palautus"
 4. Palvelu pyytää nyt lisäämään liitettä. Opiskelija littää työnsä. 
