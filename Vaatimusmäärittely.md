@@ -54,13 +54,12 @@ Opiskelija saa valtavan hien, veren, kyyneleiden ja tuskan jälkeen opinnäytety
 ![http://i.imgur.com/wPwtz3s.png](http://i.imgur.com/wPwtz3s.png)
 
 ## Yleiset käyttötapaukset
-### [Salasanan vaihto & Työn arviointi](https://github.com/Puurtsa/delete-this-repo/wiki/User-Cases)
 
-## User case 1. Uuden salasanan luominen vanhan unohtuessa
+### User case 1. Opinnäytetyön lataaminen palveluun
 
-![http://i.imgur.com/EK8xSOK.png](http://i.imgur.com/EK8xSOK.png)
+![https://github.com/Puurtsa/delete-this-repo/wiki/K%C3%A4ytt%C3%B6tapaus-2](https://github.com/Puurtsa/delete-this-repo/wiki/K%C3%A4ytt%C3%B6tapaus-2)
 
-## User case 2. Opinnäytetyön arviointi
+### User case 2. Opinnäytetyön arviointi
 
 ![http://i.imgur.com/M8sH9xi.png](http://i.imgur.com/M8sH9xi.png)
 
